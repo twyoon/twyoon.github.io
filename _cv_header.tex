@@ -7,17 +7,19 @@
 \usepackage{needspace}
 \usepackage{tabularx}
 \usepackage{hyperref}
+\DeclareUnicodeCharacter{03B4}{\ensuremath{\delta}}
 
 \definecolor{accent}{HTML}{1A1A1A}
 \definecolor{rulegray}{HTML}{999999}
 \definecolor{softgray}{HTML}{555555}
 \hypersetup{colorlinks=true, urlcolor=accent, linkcolor=accent}
 
+% Helvetica is scaled to 0.88, giving heading sizes of 11 and 9.5 pt.
 \titleformat{\section}
-  {\normalfont\sffamily\bfseries\normalsize\color{accent}}
+  {\normalfont\sffamily\bfseries\fontsize{12.5}{13}\selectfont\color{accent}}
   {}{0em}{\MakeUppercase}[\vspace{-0.55em}{\color{rulegray}\rule{\textwidth}{0.4pt}}]
 \titlespacing*{\section}{0pt}{0.75em}{0.55em}
-\titleformat{\subsection}{\normalfont\sffamily\bfseries\small}{}{0em}{}
+\titleformat{\subsection}{\normalfont\sffamily\bfseries\fontsize{10.8}{11.5}\selectfont}{}{0em}{}
 \setlist[itemize]{leftmargin=1.1em, topsep=0.1em, itemsep=0.16em, parsep=0pt, label=\textendash, before={\interlinepenalty=10000}}
 \setlist[enumerate]{leftmargin=1.5em, topsep=0.1em, itemsep=0.16em, parsep=0pt, before={\interlinepenalty=10000}}
 \setlength{\parindent}{0pt}

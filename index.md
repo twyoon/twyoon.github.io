@@ -24,11 +24,11 @@ sections:
             at the <strong>Korea Institute of Science and Technology (KIST)</strong>. I expect to complete my Ph.D. in February 2027 and am seeking a postdoctoral position.
         </p>
         <p>
-            My research focuses on coherent control of <strong>solid-state spin defects</strong>, in particular
-            nitrogen-vacancy (NV) and substitutional nitrogen (P1) centers in diamond, and on the interactions and
-            polarization dynamics among these spin ensembles.
-            I built my group's first NV measurement setup, from the confocal optics and microwave hardware
-            to the control and data acquisition software, which served as the platform for my doctoral research.
+            My research focuses on coherent control of <strong>solid-state spin defects</strong>. At SNU, I use nitrogen-vacancy
+            (NV) centers in diamond to polarize ensembles of substitutional nitrogen (P1) spins and probe their
+            collective coherence. At KIST, I use a single NV spin to study
+            postselected sensing under dephasing. My broader interests include spin–photon interfaces
+            and the many-body dynamics of dipolar spin ensembles.
         </p>
     </div>
 </section>
@@ -49,20 +49,7 @@ sections:
                 coherent dynamics.
             </p>
             <p class="research-links">
-                <a href="https://doi.org/10.48550/arXiv.2602.17074" target="_blank">arXiv:2602.17074</a> (2026)
-            </p>
-        </div>
-    </div>
-
-    <div class="research-item">
-        <div class="research-figure">
-            <a href="./assets/research_figs/Slide2.png" target="_blank"><img src="./assets/research_figs/Slide2.png" alt="P1-P1 DEER sequence and measured spectra between spectrally resolved P1 subensembles"></a>
-        </div>
-        <div class="research-text">
-            <h3>Controlled polarization exchange between P1 subensembles</h3>
-            <p>
-                I demonstrated controlled polarization transfer between spectrally resolved P1 subensembles by extending
-                the NV&ndash;P1 protocols to interactions within the P1 ensemble.
+                <a href="https://doi.org/10.1103/wb7g-n643" target="_blank">Physical Review Applied</a> (2026, accepted) &middot; <a href="https://doi.org/10.48550/arXiv.2602.17074" target="_blank">arXiv:2602.17074</a> (2026)
             </p>
         </div>
     </div>

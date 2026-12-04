@@ -49,11 +49,17 @@ function Pandoc(doc)
     if block.t == 'Header' and block.level == 1 then
       flush_references()
       section = pandoc.utils.stringify(block.content)
-      if section == 'Technical Skills' then
+      if section == 'Presentations' then
+        output:insert(raw('\\Needspace{8\\baselineskip}'))
+      elseif section == 'Technical Skills' then
         output:insert(raw('\\Needspace{6\\baselineskip}'))
       elseif section == 'References' then
         output:insert(raw('\\Needspace{10\\baselineskip}'))
       end
+      output:insert(block)
+    elseif block.t == 'Header' and block.level == 3 and
+        (section == 'Publications' or section == 'Presentations') then
+      block.level = 2
       output:insert(block)
     elseif block.t == 'Para' and (section == 'Education' or section == 'Research Experience') then
       local parts = lines(block.content)
@@ -75,11 +81,15 @@ function Pandoc(doc)
       else
         output:insert(block)
       end
-    elseif block.t == 'BulletList' and section == 'Research Experience' then
+    elseif block.t == 'BulletList' and (section == 'Research Interests' or section == 'Research Experience') then
       output:insert(block)
       output:insert(raw('\\vspace{0.5em}'))
     elseif block.t == 'Para' and section == 'Publications' then
       output:insert(raw('{\\small\\color{softgray}' .. latex(block.content) .. '}\\par\\vspace{0.45em}'))
+    elseif block.t == 'OrderedList' and section == 'Presentations' then
+      output:insert(raw('\\begingroup\\raggedright'))
+      output:insert(block)
+      output:insert(raw('\\endgroup'))
     elseif block.t == 'OrderedList' and section == 'Publications' then
       -- Names need only a single rule, with no line breaking inside the name.
       output:insert(block:walk({Underline = function(el)
@@ -95,7 +105,7 @@ function Pandoc(doc)
       for _, item in ipairs(block.content) do
         table.insert(courses, latex(lines(item[1].content)[1]))
       end
-      output:insert(raw('{\\small ' .. table.concat(courses, '\\enspace\\textperiodcentered\\enspace ') .. '}\\par'))
+      output:insert(raw('{\\small\\raggedright ' .. table.concat(courses, '\\enspace\\textperiodcentered\\enspace ') .. '\\par}'))
     elseif block.t == 'OrderedList' and section == 'Honors and Awards' then
       local items = {}
       for _, item in ipairs(block.content) do
