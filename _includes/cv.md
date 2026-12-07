@@ -34,7 +34,7 @@ Advisor: [Prof. Hyunyong Choi](https://choigroup.snu.ac.kr/)
 
 - Created site-controlled single color centers in diamond and hBN by femtosecond laser writing with SLM-based aberration correction.
 
-- Built the group’s first NV measurement system, integrating confocal microscopy, microwave pulse control, and Python-based data acquisition.
+- Built the NV measurement setup from scratch, integrating confocal microscopy, microwave pulse control, and Python-based data acquisition.
 
 # **Presentations**
 
