@@ -49,7 +49,7 @@ sections:
                 coherent dynamics.
             </p>
             <p class="research-links">
-                <a href="https://doi.org/10.1103/wb7g-n643" target="_blank">Physical Review Applied</a> (2026, accepted) &middot; <a href="https://doi.org/10.48550/arXiv.2602.17074" target="_blank">arXiv:2602.17074</a> (2026)
+                <a href="https://doi.org/10.1103/wb7g-n643" target="_blank"><em>Physical Review Applied</em> <strong>26</strong>, 064044 (2026)</a>
             </p>
         </div>
     </div>
